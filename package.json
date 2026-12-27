@@ -1,0 +1,16 @@
+{
+  "name": "distributed-agent-worker",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "A small standalone distributed worker and lease-based scheduler demonstration.",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node server.mjs",
+    "worker": "node worker.mjs",
+    "demo": "node demo.mjs",
+    "demo:http": "node demo.mjs --http",
+    "test": "node --test scheduler.test.mjs http.test.mjs",
+    "test:http": "node --test socket.test.mjs"
+  }
+}
